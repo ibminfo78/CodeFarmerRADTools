@@ -4,6 +4,7 @@
 独创B、C合一，融合一套B转C引擎，完美实现左、右手互博，鸡儿实现易用又强大，最终实现舒、大、强！！！
 <img width="880" height="710" alt="EventEditing" src="https://github.com/user-attachments/assets/5e3c71a2-6f97-4de1-949f-95ad7ee88bf1" />
 效果图：
+
 <img width="624" height="551" alt="Event0" src="https://github.com/user-attachments/assets/15e5e106-dc0d-4a17-ad27-c47e3f99b6a3" />
 <img width="624" height="551" alt="Event1" src="https://github.com/user-attachments/assets/8782f392-7b0d-48c9-b931-05f94dcfc0ac" />
 <img width="880" height="710" alt="EventEditing_BCode" src="https://github.com/user-attachments/assets/a835763d-0b0c-4cbc-b697-844f42824ba6" />
